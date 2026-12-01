@@ -22,6 +22,9 @@ https://lwn.net/Kernel/LDD3/
 
 https://www.amazon.com/Understanding-Linux-Kernel-Third-Daniel/dp/0596005652/ref=sr_1_1?s=books&sr=1-1
 
+5. The Linux Memory Manager by Lorenzo Stoakes
+
+https://nostarch.com/linux-memory-manager
 
 ## Exploits 
 
@@ -33,7 +36,7 @@ https://github.com/xairy/linux-kernel-exploitation
 
 1. The Linux Foundation 
 
-https://www.youtube.com/@LinuxfoundationOrg/videos
+https://www.youtube.com/@LinuxfoundationOrg/
 
 2. Linux Plumbers Conference
 
@@ -47,9 +50,9 @@ https://www.youtube.com/@KernelRecipes
 
 https://www.youtube.com/@keescook8973
 
-5. xairy (Andrey Konavalov)
+5. xairy (Andrey Konovalov)
 
-https://www.youtube.com/@andreykonovalov6463/videos
+https://www.youtube.com/@andreykonovalov6463
 
 ## E-zines ? 
 
