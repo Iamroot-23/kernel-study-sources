@@ -74,3 +74,22 @@ https://linuxgazette.net/
 1. linux insides by 0xax 
 
 https://0xax.gitbooks.io/linux-insides/content/
+
+
+## Community and Fuzzing  
+
+1. LKML 
+
+https://lkml.org/
+
+2. Lore 
+
+https://lore.kernel.org/
+
+3. syzbot 
+
+https://syzkaller.appspot.com/upstream
+
+4. syzcaller 
+
+https://github.com/google/syzkaller
