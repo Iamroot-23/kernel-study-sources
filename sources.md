@@ -1,35 +1,32 @@
 I thought it would be a good idea to store some materials to study the Linux Kernel like [ctfwiki](https://ctf-wiki.org/en/) does for ctfs. 
 
-I don't know a lot about Kernels, so please feel free to modify this.
+I don't know a lot about the Kernel, so please feel free to modify this.
 
-Most of the books are really outdated other than LKMPG... 
+## Community & Infrastructure
 
-## Books 
+1. [lore.kernel.org](https://lore.kernel.org/) 
 
-1. The Linux Kernel Module Programming Guide by Peter Jay Salzman, Michael Burian, Ori Pomerantz, Bob Mottram, Jim Huang
+The Linux Kernel's archive. 
 
-https://sysprog21.github.io/lkmpg/
+2. [Official Docs](https://docs.kernel.org/)
 
-2. Linux Kernel Development by Robert Love 
+The goto documentation for Kernel guys.
 
-https://www.amazon.com/Linux-Kernel-Development-Robert-Love/dp/0672329468/ref=sr_1_4?s=books&sr=1-4
+3. [subspace.kernel.org](https://subspace.kernel.org/vger.kernel.org.html)
 
-3. Linux Device Drivers by Jonathan Corbet, Alessandro Rubini, and Greg Kroah-Hartman 
+A website to easily search for the Kernel subsystem your interested in. 
 
-https://lwn.net/Kernel/LDD3/
+4. [Linux Kernel Self-Protection Project](https://kspp.github.io/) aka KSPP
 
-4. Understanding the Linux Kernel by Daniel P. Bovet and Marco Cesati 
+What Kees and the Kernel hardening group have been working on. 
 
-https://www.amazon.com/Understanding-Linux-Kernel-Third-Daniel/dp/0596005652/ref=sr_1_1?s=books&sr=1-1
+5. [syzbot](https://syzkaller.appspot.com/upstream) 
 
-5. [The Linux Memory Manager](https://nostarch.com/linux-memory-manager) by Lorenzo Stoakes
+Kernel's fuzzing infrastructure syzbot.
 
-A recent MM book by the Kernel's mm maintainer.
+6. [syzkaller](https://github.com/google/syzkaller)
 
-
-## Security & Exploits 
-
-1. [xairy's linux-kernel-exploitation](https://github.com/xairy/linux-kernel-exploitation) 
+Google's syzkaller repo.
 
 
 ## Youtube 
@@ -76,36 +73,9 @@ Articles on various GNU/Linux topics.
 
 Currently under construction, so look for archived versions for now.
 
-
-## Community & Infrastructure
-
-1. [lore.kernel.org](https://lore.kernel.org/) 
-
-The Linux Kernel's archive. 
-
-2. [Official Docs](https://docs.kernel.org/)
-
-The goto documentation for Kernel guys.
-
-3. [subspace.kernel.org](https://subspace.kernel.org/vger.kernel.org.html)
-
-A website to easily search for the Kernel subsystem your interested in. 
-
-4. [Linux Kernel Self-Protection Project](https://kspp.github.io/) aka KSPP
-
-What Kees and the Kernel hardening group have been working on. 
-
-5. [syzbot](https://syzkaller.appspot.com/upstream) 
-
-Kernel's fuzzing infrastructure syzbot.
-
-6. [syzkaller](https://github.com/google/syzkaller)
-
-Google's syzkaller repo.
-
 ## Obsolete or Malfunctioning
 
-1. [Kernel Newbies](https://linuxgazette.net/) 
+1. [Kernel Newbies](https://kernelnewbies.org/) 
 
 This used to be the onboarding place for new Kernel programmers, but seems outdated nowadays.
 
@@ -117,7 +87,36 @@ Now obsolete, but you can check out the archive challenges [here](https://github
 
 lwn.net's previous rival, now obsolete as well. 
 
-
 4. [LKML.org](https://lkml.org/)
 
 LKML has been returning HTTP 502 over the past week.
+
+
+Most of the books are really outdated other than LKMPG, I don't think studying by books are a good idea.
+
+## Books 
+
+1. The Linux Kernel Module Programming Guide by Peter Jay Salzman, Michael Burian, Ori Pomerantz, Bob Mottram, Jim Huang
+
+https://sysprog21.github.io/lkmpg/
+
+2. Linux Kernel Development by Robert Love 
+
+https://www.amazon.com/Linux-Kernel-Development-Robert-Love/dp/0672329468/ref=sr_1_4?s=books&sr=1-4
+
+3. Linux Device Drivers by Jonathan Corbet, Alessandro Rubini, and Greg Kroah-Hartman 
+
+https://lwn.net/Kernel/LDD3/
+
+4. Understanding the Linux Kernel by Daniel P. Bovet and Marco Cesati 
+
+https://www.amazon.com/Understanding-Linux-Kernel-Third-Daniel/dp/0596005652/ref=sr_1_1?s=books&sr=1-1
+
+5. [The Linux Memory Manager](https://nostarch.com/linux-memory-manager) by Lorenzo Stoakes
+
+A recent MM book by the Kernel's mm maintainer.
+
+
+## Exploits 
+
+1. [xairy's linux-kernel-exploitation](https://github.com/xairy/linux-kernel-exploitation)
