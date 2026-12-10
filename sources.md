@@ -22,74 +22,102 @@ https://lwn.net/Kernel/LDD3/
 
 https://www.amazon.com/Understanding-Linux-Kernel-Third-Daniel/dp/0596005652/ref=sr_1_1?s=books&sr=1-1
 
-5. The Linux Memory Manager by Lorenzo Stoakes
+5. [The Linux Memory Manager](https://nostarch.com/linux-memory-manager) by Lorenzo Stoakes
 
-https://nostarch.com/linux-memory-manager
+A recent MM book by the Kernel's mm maintainer.
 
-## Exploits 
 
-1. xairy's linux-kernel-exploitation 
+## Security & Exploits 
 
-https://github.com/xairy/linux-kernel-exploitation
+1. [xairy's linux-kernel-exploitation](https://github.com/xairy/linux-kernel-exploitation) 
+
 
 ## Youtube 
 
-1. The Linux Foundation 
+1. [The Linux Foundation](https://www.youtube.com/@LinuxfoundationOrg/) 
 
-https://www.youtube.com/@LinuxfoundationOrg/
+Mentorship series, OSS summit and much more.
 
-2. Linux Plumbers Conference
+2. [Linux Plumbers Conference](https://www.youtube.com/@LinuxPlumbersConference)
 
-https://www.youtube.com/@LinuxPlumbersConference
+Niche talks given by Kernel programmers.
 
-3. Kernel Recipes 
+3. [Kernel Recipes](https://www.youtube.com/@KernelRecipes) 
 
-https://www.youtube.com/@KernelRecipes
+Talks exclusively given by Kernel maintainers.
 
-4. Kees Cook 
+4. [SUSE LABS](https://www.youtube.com/@suselabs6148)
 
-https://www.youtube.com/@keescook8973
+SUSE, the Linux distro vendor has talks held by Kernel/Toolchain programmers. 
 
-5. xairy (Andrey Konovalov)
+5. [Kees Cook](https://www.youtube.com/@keescook8973) 
 
-https://www.youtube.com/@andreykonovalov6463
+The man behind KSPP doing some coding. 
 
-## E-zines ? 
+6. [xairy (Andrey Konovalov)](https://www.youtube.com/@andreykonovalov6463)
 
-1. lwn.net 
-
-https://lwn.net/
-
-2. phoronix 
-
-https://www.phoronix.com/
-
-3. Linux Gazette 
-
-https://linuxgazette.net/
+Previously Google. A famous Kernel hacker.
 
 
-## Blogs ? 
+## E-zines  
 
-1. linux insides by 0xax 
+1. [lwn.net](https://lwn.net/) 
 
-https://0xax.gitbooks.io/linux-insides/content/
+Many articles for Kernel programmers, sometimes helpful for toolchain programmers.
+
+2. [phoronix](https://www.phoronix.com/) 
+
+Articles on various GNU/Linux topics. 
 
 
-## Community and Fuzzing  
+## Blogs 
 
-1. LKML 
+1. [linux insides by 0xax](https://0xax.gitbooks.io/linux-insides/content/)
 
-https://lkml.org/
+Currently under construction, so look for archived versions for now.
 
-2. Lore 
 
-https://lore.kernel.org/
+## Community & Infrastructure
 
-3. syzbot 
+1. [lore.kernel.org](https://lore.kernel.org/) 
 
-https://syzkaller.appspot.com/upstream
+The Linux Kernel's archive. 
 
-4. syzcaller 
+2. [Official Docs](https://docs.kernel.org/)
 
-https://github.com/google/syzkaller
+The goto documentation for Kernel guys.
+
+3. [subspace.kernel.org](https://subspace.kernel.org/vger.kernel.org.html)
+
+A website to easily search for the Kernel subsystem your interested in. 
+
+4. [Linux Kernel Self-Protection Project](https://kspp.github.io/) aka KSPP
+
+What Kees and the Kernel hardening group have been working on. 
+
+5. [syzbot](https://syzkaller.appspot.com/upstream) 
+
+Kernel's fuzzing infrastructure syzbot.
+
+6. [syzkaller](https://github.com/google/syzkaller)
+
+Google's syzkaller repo.
+
+## Obsolete or Malfunctioning
+
+1. [Kernel Newbies](https://linuxgazette.net/) 
+
+This used to be the onboarding place for new Kernel programmers, but seems outdated nowadays.
+
+2. [Eudyptula Challenges](http://eudyptula-challenge.org/)
+
+Now obsolete, but you can check out the archive challenges [here](https://github.com/iamkarthikbk/eudyptula). 
+
+3. [linux gazette](https://linuxgazette.net/) 
+
+lwn.net's previous rival, now obsolete as well. 
+
+
+4. [LKML.org](https://lkml.org/)
+
+LKML has been returning HTTP 502 over the past week.
