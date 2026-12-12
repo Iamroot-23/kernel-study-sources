@@ -10,7 +10,7 @@ The Linux Kernel's archive.
 
 2. [Official Docs](https://docs.kernel.org/)
 
-The goto documentation for Kernel guys.
+The goto documentation for Kernel people.
 
 3. [subspace.kernel.org](https://subspace.kernel.org/vger.kernel.org.html)
 
@@ -65,6 +65,10 @@ Many articles for Kernel programmers, sometimes helpful for toolchain programmer
 2. [phoronix](https://www.phoronix.com/) 
 
 Articles on various GNU/Linux topics. 
+
+3. [LINUX Journal](https://www.linuxjournal.com/)
+
+One of the og ezines.
 
 
 ## Blogs 
