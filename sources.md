@@ -28,6 +28,14 @@ Kernel's fuzzing infrastructure syzbot.
 
 Google's syzkaller repo.
 
+7. [ClangBuiltLinux](https://github.com/clangbuiltlinux)
+
+Did you know you can compile the Kernel with Clang/LLVM instead of GCC/binutils? 
+
+## Kernel Build Infrastructure
+
+[Plumbing](plumbing.md)
+
 
 ## Youtube 
 
