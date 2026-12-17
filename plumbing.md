@@ -22,7 +22,6 @@ There are many guides/tutorials on virtme-ng from Andrea himself in [kernel-reci
 
 [debconf 2025](https://www.youtube.com/watch?v=mEiGuiT8S2w) also has a talk on it as well. 
 
-
 lwn.net's [Faster kernel testing with virtme-ng](https://lwn.net/Articles/951313/) also discusses virtme-ng in detail.
 
 4. [b4](https://b4.docs.kernel.org/en/latest/#)
@@ -35,6 +34,35 @@ lwn.net's [Faster kernel testing with virtme-ng](https://lwn.net/Articles/951313
 
 The Kernel documentation has a dedicated page on [coccinelle](https://docs.kernel.org/dev-tools/coccinelle.html) as well.
 
+* ### Email Clients 
+
+    1. [Mutt](http://www.mutt.org/)
+
+        A classic email client. 
+
+        [wikiepdia](https://en.wikipedia.org/wiki/Mutt_(email_client))
+
+    2. [neomutt](https://neomutt.org/)
+
+        Mutt's fork, the `neo` prefix reminds me of neovim, the fork of vim.
+
+    3. [Thunderbird](https://en.wikipedia.org/wiki/Mozilla_Thunderbird)
+
+        GUI based mail client, from Firefox.
+
+        Installed on Ubuntu by default, the de-facto standard imo. 
+
+        [wikipedia](https://en.wikipedia.org/wiki/Mozilla_Thunderbird)
+
+    4. [GNU Emacs](https://en.wikipedia.org/wiki/GNU_Emacs)
+
+        Derived from [Emacs](https://en.wikipedia.org/wiki/Emacs) written by RMS. 
+
+        Many veterans with a lot of experience such as Graydon Hoare, Rui Ueyama, and many others use it.
+
+    5. Gmail
+
+        I recommend using gmail, if it's your first time using `git send-email`, or if you use gmail as your everyday email which most people do.
 
 ## Kernel Plumbing
 
