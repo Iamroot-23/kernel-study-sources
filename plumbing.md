@@ -58,7 +58,7 @@ The Kernel documentation has a dedicated page on [coccinelle](https://docs.kerne
 
         Derived from [Emacs](https://en.wikipedia.org/wiki/Emacs) written by RMS. 
 
-        Many veterans with a lot of experience such as Graydon Hoare, Rui Ueyama, and many others use it.
+        Many veterans with a lot of experience such as Graydon Hoare, Rui Ueyama use it.
 
     5. Gmail
 
