@@ -136,3 +136,7 @@ A recent MM book by the Kernel's mm maintainer.
 ## Exploits 
 
 1. [xairy's linux-kernel-exploitation](https://github.com/xairy/linux-kernel-exploitation)
+
+## 한국어 자료 및 정보 
+
+[한국어 자료](korean-sources.md)
