@@ -36,37 +36,13 @@ A website where you can see patches sent to the Kernel.
 
 Did you know you can compile the Kernel with Clang/LLVM instead of GCC/binutils? 
 
+## Kernel Courses 
+
+[courses](courses.md)
+
 ## Kernel Build Infrastructure
 
 [Plumbing](plumbing.md)
-
-
-## Youtube 
-
-1. [The Linux Foundation](https://www.youtube.com/@LinuxfoundationOrg/) 
-
-Mentorship series, OSS summit and much more.
-
-2. [Linux Plumbers Conference](https://www.youtube.com/@LinuxPlumbersConference)
-
-Niche talks given by Kernel programmers.
-
-3. [Kernel Recipes](https://www.youtube.com/@KernelRecipes) 
-
-Talks exclusively given by Kernel maintainers.
-
-4. [SUSE LABS](https://www.youtube.com/@suselabs6148)
-
-SUSE, the Linux distro vendor has talks held by Kernel/Toolchain programmers. 
-
-5. [Kees Cook](https://www.youtube.com/@keescook8973) 
-
-The man behind KSPP doing some coding. 
-
-6. [xairy (Andrey Konovalov)](https://www.youtube.com/@andreykonovalov6463)
-
-Previously Google. A famous Kernel hacker.
-
 
 ## E-zines  
 
@@ -132,6 +108,31 @@ https://www.amazon.com/Understanding-Linux-Kernel-Third-Daniel/dp/0596005652/ref
 
 A recent MM book by the Kernel's mm maintainer.
 
+## Youtube 
+
+1. [The Linux Foundation](https://www.youtube.com/@LinuxfoundationOrg/) 
+
+Mentorship series, OSS summit and much more.
+
+2. [Linux Plumbers Conference](https://www.youtube.com/@LinuxPlumbersConference)
+
+Niche talks given by Kernel programmers.
+
+3. [Kernel Recipes](https://www.youtube.com/@KernelRecipes) 
+
+Talks exclusively given by Kernel maintainers.
+
+4. [SUSE LABS](https://www.youtube.com/@suselabs6148)
+
+SUSE, the Linux distro vendor has talks held by Kernel/Toolchain programmers. 
+
+5. [Kees Cook](https://www.youtube.com/@keescook8973) 
+
+The man behind KSPP doing some coding. 
+
+6. [xairy (Andrey Konovalov)](https://www.youtube.com/@andreykonovalov6463)
+
+Previously Google. A famous Kernel hacker.
 
 ## Exploits 
 
