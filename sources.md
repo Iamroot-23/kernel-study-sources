@@ -38,7 +38,7 @@ Did you know you can compile the Kernel with Clang/LLVM instead of GCC/binutils?
 
 ## Kernel Courses 
 
-[courses](courses.md)
+[Courses](courses.md)
 
 ## Kernel Build Infrastructure
 
